@@ -1,0 +1,8 @@
+{
+  "name": "S.A.E - Sistema de Auxílio Escolar",
+  "description": "Uma plataforma avançada de auxílio estudantil com professores virtuais especializados, geradores de trabalhos acadêmicos e ferramentas de análise inteligente.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
